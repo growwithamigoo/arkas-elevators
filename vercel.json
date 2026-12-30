@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/index.php", "destination": "/", "permanent": true },
+    { "source": "/about.php", "destination": "/about", "permanent": true },
+    { "source": "/lifts.php", "destination": "/lifts", "permanent": true },
+    { "source": "/services.php", "destination": "/services", "permanent": true },
+    { "source": "/gallery.php", "destination": "/gallery", "permanent": true },
+    { "source": "/contact.php", "destination": "/contact", "permanent": true }
+  ]
+}
