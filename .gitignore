@@ -1,0 +1,6 @@
+# Sensitive runtime data (see README.md)
+storage/enquiries.php
+
+# OS and local editor/tool files
+.DS_Store
+.claude/
