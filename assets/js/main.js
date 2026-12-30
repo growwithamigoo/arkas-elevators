@@ -25,21 +25,6 @@
         });
     });
 
-    // Floor panel highlights the section in view.
-    var stops = document.querySelectorAll('.floor-panel a');
-    if (stops.length && 'IntersectionObserver' in window) {
-        var watcher = new IntersectionObserver(function (entries) {
-            entries.forEach(function (entry) {
-                if (!entry.isIntersecting) { return; }
-                stops.forEach(function (s) { s.classList.toggle('active', s.hash === '#' + entry.target.id); });
-            });
-        }, { rootMargin: '-45% 0px -50% 0px' });
-        stops.forEach(function (s) {
-            var target = document.querySelector(s.hash);
-            if (target) { watcher.observe(target); }
-        });
-    }
-
     // Lift planner.
     var planner = document.querySelector('[data-planner]');
     if (planner) {
